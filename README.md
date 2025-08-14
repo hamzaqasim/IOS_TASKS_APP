@@ -23,7 +23,7 @@ A simple iOS task management app built with Swift and UIKit.
 
 1. Clone this repository
 ```bash
-git clone https://github.com/yourusername/tasks-app.git
+git clone https://github.com/yourusername/tasks-app.git](https://github.com/hamzaqasim/IOS_TASKS_APP.git
 ```
 
 2. Open `tasks.xcodeproj` in Xcode
@@ -56,4 +56,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## Author
 
-Created by [Your Name]
+Created by hamza
