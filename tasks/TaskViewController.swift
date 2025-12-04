@@ -50,9 +50,9 @@ class TaskViewController: UIViewController {
         // Shift all tasks after this one down by one position
         for i in taskIndex..<count {
             if let nextTask = UserDefaults.standard.value(forKey: "task_\(i + 1)") as? String {
-                UserDefaults.standard.set(nextTask, forKey: "task_\(i)")
+               // UserDefaults.standard.set(nextTask, forKey: "task_\(i)")
             } else {
-                UserDefaults.standard.removeObject(forKey: "task_\(i)")
+               // UserDefaults.standard.removeObject(forKey: "task_\(i)")
             }
         }
 
