@@ -55,8 +55,8 @@ class EntryViewController: UIViewController ,UITextFieldDelegate {
 
         let newCount = count + 1
 
-        UserDefaults.standard.set(newCount, forKey: "count")
-        UserDefaults.standard.set(text, forKey: "task_\(newCount)")
+       // UserDefaults.standard.set(newCount, forKey: "count")
+       // UserDefaults.standard.set(text, forKey: "task_\(newCount)")
 
         print("Saved task: \(text) with count: \(newCount)")
 
